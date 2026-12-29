@@ -11,7 +11,7 @@
 <meta property="og:title" content="Nurfatihah Rosli · Cyber Security portfolio">
 <meta property="og:description" content="Nurfatihah binti Rosli, final-year Cyber Security student at Universiti Poly-Tech Malaysia. Portfolio, SESRAS final year project, skills and certificates. Open to a 16-week internship from 22 March 2027.">
 <meta property="og:url" content="https://teha526.github.io/">
-<meta property="og:image" content="https://teha526.github.io/img/photo.webp?v=23fc07ce">
+<meta property="og:image" content="https://teha526.github.io/img/photo.webp?v=3ffee04d">
 <link rel="canonical" href="https://teha526.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,6 +274,27 @@ h1 .l2{display:inline-block;margin:.1em 0 0 .5em;font-style:italic;font-weight:5
 .pj p{color:var(--itx)}
 .pj .chips{margin-top:18px}
 
+.pj.wide{grid-column:1/-1}
+.gym{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,4vw,56px);align-items:center;margin-bottom:16px;padding:clamp(22px,3.4vw,44px);border-radius:24px;background:var(--c2);border:1px solid var(--cl);border-top:2px solid var(--gd);box-shadow:0 30px 60px -42px rgba(60,45,20,.5)}
+@media(max-width:900px){.gym{grid-template-columns:minmax(0,1fr)}}
+.gym .when{font:13px var(--mono);color:var(--gd)}
+.gym h3{margin:8px 0 12px;font:600 clamp(28px,3vw,38px)/1.08 var(--serif)}
+.gym .d{color:var(--itx)}
+.gym .chips{margin-top:18px}
+.gwin{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--cl);box-shadow:0 34px 60px -34px rgba(60,45,20,.6)}
+.gbar{display:flex;align-items:center;gap:12px;height:36px;padding:0 14px;background:#efe6d6;border-bottom:1px solid var(--cl);font:13px var(--mono);color:var(--itx)}
+.gbar span{display:flex;gap:6px}
+.gbar i{width:9px;height:9px;border-radius:50%;background:#cbb993}
+.gbar i:first-child{background:var(--gd)}
+.gshot{position:relative;display:block;width:100%;padding:0;border:0;background:#fff;aspect-ratio:1300/602;cursor:zoom-in}
+.gshot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .45s ease}
+.gshot img.on{opacity:1}
+.gtabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.gtabs button{min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--cl);background:var(--c);font:500 13px var(--mono);color:var(--itx);cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.gtabs button:hover{border-color:var(--gd)}
+.gtabs button[aria-selected=true]{background:var(--gd);border-color:var(--gd);color:#fff}
+.gcap{margin-top:12px;min-height:3.2em;font-size:14px;line-height:1.6;color:var(--imu)}
+
 /* contact */
 .contact{position:relative;overflow:hidden;text-align:center;background:radial-gradient(60% 70% at 50% 106%,rgba(212,175,106,.17),transparent 70%),var(--k)}
 .contact::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 106%,transparent 0 69px,rgba(212,175,106,.08) 70px 71px);-webkit-mask:radial-gradient(70% 90% at 50% 100%,#000,transparent 75%);mask:radial-gradient(70% 90% at 50% 100%,#000,transparent 75%);pointer-events:none}
@@ -304,7 +325,7 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
   .js .rv,.js .hrv{opacity:1;transform:none;transition:none}
   .split .ch,.split .l2{opacity:1;transform:none;filter:none;animation:none!important}
   h1 .l2,.chip,.eyebrow i,.cur,.cue i{animation:none}
-  .btn,.tc,.pj,.frame,.ctls li,.screens img,.phone img{transition:none}
+  .btn,.tc,.pj,.frame,.ctls li,.screens img,.phone img,.gshot img{transition:none}
   .flow::after{transition:none}
 }
 </style>
@@ -342,7 +363,7 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
     </div>
     <div class="pic hrv" style="--d:.3s">
       <canvas id="globe" aria-hidden="true"></canvas>
-      <div class="arch"><img src="img/photo.webp?v=23fc07ce" alt="Portrait of Nurfatihah binti Rosli" width="720" height="960"></div>
+      <div class="arch"><img src="img/photo.webp?v=3ffee04d" alt="Portrait of Nurfatihah binti Rosli" width="720" height="960"></div>
       <span class="chip c1"><b>✓</b> Cisco CCNAv7 · ITN</span>
       <span class="chip c2"><b>3×</b> Dean's List</span>
     </div>
@@ -456,16 +477,31 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
     <p class="lab rv"><b>V</b><i></i>Certificates</p>
     <h2 class="rv">Cisco Networking <em>Academy</em></h2>
     <div class="certs">
-      <article class="rv"><button class="frame zoom" type="button" data-cap="CCNAv7: Introduction to Networks · Cisco Networking Academy · 13 Feb 2023"><img src="img/cert_ccna.webp?v=23fc07ce" alt="Certificate for CCNAv7: Introduction to Networks" loading="lazy"></button>
+      <article class="rv"><button class="frame zoom" type="button" data-cap="CCNAv7: Introduction to Networks · Cisco Networking Academy · 13 Feb 2023"><img src="img/cert_ccna.webp?v=3ffee04d" alt="Certificate for CCNAv7: Introduction to Networks" loading="lazy"></button>
         <div class="cinfo"><p class="when">13 Feb 2023</p><h3>CCNAv7: Introduction to Networks</h3><p class="org">Cisco Networking Academy</p><code>ID 5ef772ab-2dab-4b4c-82bb-be82f1c85735</code></div></article>
-      <article class="rv"><button class="frame zoom" type="button" data-cap="Cybersecurity Essentials · Cisco Networking Academy · 06 Dec 2023"><img src="img/cert_cyber.webp?v=23fc07ce" alt="Certificate for Cybersecurity Essentials" loading="lazy"></button>
+      <article class="rv"><button class="frame zoom" type="button" data-cap="Cybersecurity Essentials · Cisco Networking Academy · 06 Dec 2023"><img src="img/cert_cyber.webp?v=3ffee04d" alt="Certificate for Cybersecurity Essentials" loading="lazy"></button>
         <div class="cinfo"><p class="when">06 Dec 2023</p><h3>Cybersecurity Essentials</h3><p class="org">Cisco Networking Academy</p><code>ID e44ef569-1c49-44e3-97f9-f0dceb0d8cb3</code></div></article>
     </div>
 
     <h3 class="ph rv">Other <em>projects</em></h3>
+    <article class="gym rv" id="gymnastics">
+      <div>
+        <p class="when">2023 · Diploma Final Year Project</p>
+        <h3>Gymnastics Information Website</h3>
+        <p class="d">A website that introduces gymnastics to beginners. It covers the history, types, events and athletes, has a guide on how to start, and lets visitors send feedback. Built at Kolej Poly-Tech MARA Alor Setar.</p>
+        <ul class="chips"><li>PHP</li><li>HTML</li><li>XAMPP</li><li>NetBeans</li></ul>
+      </div>
+      <div>
+        <div class="gwin">
+          <div class="gbar"><span aria-hidden="true"><i></i><i></i><i></i></span><b id="gname" style="font-weight:500">Home</b></div>
+          <button class="gshot" id="gshot" type="button" role="tabpanel" aria-label="Open this gymnastics website screen full size"></button>
+        </div>
+        <div class="gtabs" id="gtabs" role="tablist" aria-label="Gymnastics website screens"></div>
+        <p class="gcap" id="gcap" aria-live="polite"></p>
+      </div>
+    </article>
     <div class="pjs">
-      <article class="pj rv"><p class="when">2024 · Tok One Skill Sdn. Bhd.</p><h3>Online Service Booking Website</h3><p>Customers book home services such as plumbing, handyman and electrician work. Includes an admin page for managing bookings.</p><ul class="chips"><li>PHP</li><li>MySQL</li></ul></article>
-      <article class="pj rv"><p class="when">2023 · Diploma Final Year Project</p><h3>Gymnastics Information Website</h3><p>An information website about gymnastics, built at Kolej Poly-Tech MARA Alor Setar.</p><ul class="chips"><li>PHP</li><li>HTML</li></ul></article>
+      <article class="pj wide rv"><p class="when">2024 · Tok One Skill Sdn. Bhd.</p><h3>Online Service Booking Website</h3><p>Customers book home services such as plumbing, handyman and electrician work. Includes an admin page for managing bookings.</p><ul class="chips"><li>PHP</li><li>MySQL</li></ul></article>
     </div>
   </div>
 </section>
@@ -641,9 +677,9 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
   ];
   const tabs = $('#vtabs'), scr = $('#screens'), ph = $('#phone'), vurl = $('#vurl'), vcap = $('#vcap');
   tabs.innerHTML = views.map((v, i) => `<button type="button" role="tab" id="vt${i}" aria-controls="screens" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(v[0])}</button>`).join('');
-  scr.innerHTML = views.map((v, i) => `<img src="img/${v[2]}.webp?v=23fc07ce" alt="SESRAS ${esc(v[1])}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  scr.innerHTML = views.map((v, i) => `<img src="img/${v[2]}.webp?v=3ffee04d" alt="SESRAS ${esc(v[1])}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
   const phs = [...new Set(views.map(v => v[4]).filter(Boolean))];
-  ph.innerHTML = phs.map((p, i) => `<img src="img/${p}.webp?v=23fc07ce" alt="" data-k="${p}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  ph.innerHTML = phs.map((p, i) => `<img src="img/${p}.webp?v=3ffee04d" alt="" data-k="${p}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
   const tbs = $$('#vtabs button'), ims = $$('#screens img'), pims = $$('#phone img');
   let cur = 0, auto = !rm, el = 0, hover = false, seen = false, vraf = 0, vlast = 0;
   const DUR = 5200;
@@ -673,6 +709,34 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
     vraf = seen ? requestAnimationFrame(vloop) : 0;
   };
   if (auto && 'IntersectionObserver' in window) new IntersectionObserver(es => { seen = es[0].isIntersecting; if (seen && auto && !vraf) { vlast = 0; vraf = requestAnimationFrame(vloop); } }, { threshold: 0.3 }).observe(vwr);
+
+  // gymnastics website screens
+  const gym = [
+    ['Home', 'gym_home', 'Home page: a short introduction to the sport.'],
+    ['History', 'gym_history', 'History: how gymnastics grew from 1881 until today.'],
+    ['Types', 'gym_types', 'Types of gymnastics: each type explained, with a video.'],
+    ['Events', 'gym_events', 'Gymnastics events: vault, balance beam, floor exercise, uneven bars and more.'],
+    ['Athletes', 'gym_athletes', 'Athletes: Malaysian and international gymnasts.'],
+    ['Guide', 'gym_guide', 'Guide for beginners: workouts, coaching, clubs and the benefits of joining.'],
+    ['Feedback', 'gym_feedback', 'Comment and feedback form for visitors.']
+  ];
+  const gtabs = $('#gtabs'), gshot = $('#gshot'), gname = $('#gname'), gcap = $('#gcap');
+  gtabs.innerHTML = gym.map((g, i) => `<button type="button" role="tab" id="gt${i}" aria-controls="gshot">${esc(g[0])}</button>`).join('');
+  gshot.innerHTML = gym.map(g => `<img src="img/${g[1]}.webp?v=3ffee04d" alt="Gymnastics website, ${esc(g[0])} page" loading="lazy">`).join('');
+  const gbs = $$('#gtabs button'), gis = $$('#gshot img');
+  let gcur = 0;
+  const gshow = (i, focus) => {
+    gcur = (i + gym.length) % gym.length;
+    gbs.forEach((b, k) => { b.setAttribute('aria-selected', k === gcur); b.tabIndex = k === gcur ? 0 : -1; });
+    gis.forEach((m, k) => m.classList.toggle('on', k === gcur));
+    gname.textContent = gym[gcur][0]; gcap.textContent = gym[gcur][2];
+    if (focus) gbs[gcur].focus();
+  };
+  gshow(0);
+  gbs.forEach((b, i) => b.addEventListener('click', () => gshow(i)));
+  gtabs.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); gshow(gcur + (e.key === 'ArrowRight' ? 1 : -1), true); }
+  });
 
   // security controls
   const ctls = [
@@ -750,6 +814,7 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
   const open = (src, alt, cap) => { li.src = src; li.alt = alt; lc.textContent = cap; try { lb.showModal(); } catch (err) { lb.setAttribute('open', ''); } };
   $$('.zoom').forEach(b => b.addEventListener('click', () => { const im = b.querySelector('img'); open(im.src, im.alt, b.dataset.cap || im.alt); }));
   scr.addEventListener('click', () => { const im = ims[cur]; open(im.src, im.alt, views[cur][3]); });
+  gshot.addEventListener('click', () => { const im = gis[gcur]; open(im.src, im.alt, gym[gcur][2]); });
   $('#lbx').addEventListener('click', () => lb.close());
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 
