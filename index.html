@@ -11,7 +11,7 @@
 <meta property="og:title" content="Nurfatihah Rosli · Cyber Security portfolio">
 <meta property="og:description" content="Nurfatihah binti Rosli, final-year Cyber Security student at Universiti Poly-Tech Malaysia. Portfolio, SESRAS final year project, skills and certificates. Open to a 16-week internship from 22 March 2027.">
 <meta property="og:url" content="https://teha526.github.io/">
-<meta property="og:image" content="https://teha526.github.io/img/photo.webp">
+<meta property="og:image" content="https://teha526.github.io/img/photo.webp?v=23fc07ce">
 <link rel="canonical" href="https://teha526.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -342,7 +342,7 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
     </div>
     <div class="pic hrv" style="--d:.3s">
       <canvas id="globe" aria-hidden="true"></canvas>
-      <div class="arch"><img src="img/photo.webp" alt="Portrait of Nurfatihah binti Rosli" width="720" height="960"></div>
+      <div class="arch"><img src="img/photo.webp?v=23fc07ce" alt="Portrait of Nurfatihah binti Rosli" width="720" height="960"></div>
       <span class="chip c1"><b>✓</b> Cisco CCNAv7 · ITN</span>
       <span class="chip c2"><b>3×</b> Dean's List</span>
     </div>
@@ -456,9 +456,9 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
     <p class="lab rv"><b>V</b><i></i>Certificates</p>
     <h2 class="rv">Cisco Networking <em>Academy</em></h2>
     <div class="certs">
-      <article class="rv"><button class="frame zoom" type="button" data-cap="CCNAv7: Introduction to Networks · Cisco Networking Academy · 13 Feb 2023"><img src="img/cert_ccna.webp" alt="Certificate for CCNAv7: Introduction to Networks" loading="lazy"></button>
+      <article class="rv"><button class="frame zoom" type="button" data-cap="CCNAv7: Introduction to Networks · Cisco Networking Academy · 13 Feb 2023"><img src="img/cert_ccna.webp?v=23fc07ce" alt="Certificate for CCNAv7: Introduction to Networks" loading="lazy"></button>
         <div class="cinfo"><p class="when">13 Feb 2023</p><h3>CCNAv7: Introduction to Networks</h3><p class="org">Cisco Networking Academy</p><code>ID 5ef772ab-2dab-4b4c-82bb-be82f1c85735</code></div></article>
-      <article class="rv"><button class="frame zoom" type="button" data-cap="Cybersecurity Essentials · Cisco Networking Academy · 06 Dec 2023"><img src="img/cert_cyber.webp" alt="Certificate for Cybersecurity Essentials" loading="lazy"></button>
+      <article class="rv"><button class="frame zoom" type="button" data-cap="Cybersecurity Essentials · Cisco Networking Academy · 06 Dec 2023"><img src="img/cert_cyber.webp?v=23fc07ce" alt="Certificate for Cybersecurity Essentials" loading="lazy"></button>
         <div class="cinfo"><p class="when">06 Dec 2023</p><h3>Cybersecurity Essentials</h3><p class="org">Cisco Networking Academy</p><code>ID e44ef569-1c49-44e3-97f9-f0dceb0d8cb3</code></div></article>
     </div>
 
@@ -641,9 +641,9 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
   ];
   const tabs = $('#vtabs'), scr = $('#screens'), ph = $('#phone'), vurl = $('#vurl'), vcap = $('#vcap');
   tabs.innerHTML = views.map((v, i) => `<button type="button" role="tab" id="vt${i}" aria-controls="screens" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(v[0])}</button>`).join('');
-  scr.innerHTML = views.map((v, i) => `<img src="img/${v[2]}.webp" alt="SESRAS ${esc(v[1])}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  scr.innerHTML = views.map((v, i) => `<img src="img/${v[2]}.webp?v=23fc07ce" alt="SESRAS ${esc(v[1])}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
   const phs = [...new Set(views.map(v => v[4]).filter(Boolean))];
-  ph.innerHTML = phs.map((p, i) => `<img src="img/${p}.webp" alt="" data-k="${p}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
+  ph.innerHTML = phs.map((p, i) => `<img src="img/${p}.webp?v=23fc07ce" alt="" data-k="${p}" ${i ? 'loading="lazy"' : ''} class="${i ? '' : 'on'}">`).join('');
   const tbs = $$('#vtabs button'), ims = $$('#screens img'), pims = $$('#phone img');
   let cur = 0, auto = !rm, el = 0, hover = false, seen = false, vraf = 0, vlast = 0;
   const DUR = 5200;
