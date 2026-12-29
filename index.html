@@ -406,7 +406,7 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
       <li><span class="n">01</span><b>Parent requests</b><span>Chooses the child and who will collect.</span></li>
       <li><span class="n">02</span><b>Teacher approves</b><span>Reviews the reason and the collector.</span></li>
       <li><span class="n">03</span><b>Pass issued</b><span>A QR pass, valid today, for one use.</span></li>
-      <li><span class="n">04</span><b>Scan at the gate</b><span>Camera scan or a typed code.</span></li>
+      <li><span class="n">04</span><b>Scan and compare</b><span>Scans the pass, then checks the face against the photo.</span></li>
       <li><span class="n">05</span><b>Child released</b><span>Parent notified. The record is locked.</span></li>
     </ol>
 
@@ -630,11 +630,12 @@ footer a{display:inline-block;padding:12px 0;color:var(--mu)}
 
   // SESRAS screen viewer
   const views = [
-    ['Parent', 'Parent portal', 'parent_request_pass', 'Parent portal: the pick-up request, its QR pass, and its progress from request to release.', 'parent_request_pass_m'],
-    ['Teacher', 'Teacher portal', 'teacher_dashboard', 'Teacher portal: emergency requests waiting for approval.', ''],
+    ['Parent', 'Parent portal', 'parent_request_pass', 'Parent portal: the approved pick-up pass with its QR code, and the progress of the request.', 'parent_request_pass_m'],
+    ['Teacher', 'Teacher portal', 'teacher_dashboard', 'Teacher portal: emergency requests waiting for approval.', 'teacher_dashboard_m'],
     ['Gate scan', 'Scan pick-up pass', 'teacher_scan', 'At the gate: scan the QR pass with the camera, or type the pick-up code.', 'teacher_scan_m'],
-    ['Used pass', 'Verify pass', 'verify_used', 'A pass that was already used is refused, and the attempt goes into the security log.', 'verify_released_m'],
-    ['Admin', 'Admin portal', 'admin_dashboard', 'Admin portal: accounts, passes, rejected requests and security incidents at a glance.', ''],
+    ['Face check', 'Compare the face', 'teacher_compare', 'A valid pass is not enough. The teacher compares the photo with the person at the gate, then releases the child.', 'released_m'],
+    ['Used pass', 'Verify pass', 'verify_used', 'A pass that was already used is refused, and the attempt goes into the security log.', 'verify_used_m'],
+    ['Admin', 'Admin portal', 'admin_dashboard', 'Admin portal: releases, rejected requests and security incidents at a glance.', 'admin_dashboard_m'],
     ['Audit log', 'Security audit log', 'admin_audit', 'Security audit log with filters and CSV export.', ''],
     ['Sign-in check', 'Sign-in check', 'signin_check', 'Email sign-in check: a new browser must pick the matching number sent by email.', 'signin_prompt_m']
   ];
